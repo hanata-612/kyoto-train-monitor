@@ -1,15 +1,6 @@
 {
- "active": {
-  "jrwest:sanin1": {
-   "cause": "動物と接触",
-   "company": "JR西日本",
-   "hint": "なし(市外中心・京都市内への影響は限定的)",
-   "line": "山陰線(園部-福知山)",
-   "status": "一部列車遅延",
-   "transfer": false
-  }
- },
- "checked_at": "2026-12-01T09:22:59.919488+09:00",
+ "active": {},
+ "checked_at": "2026-12-02T01:23:44.396476+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,
