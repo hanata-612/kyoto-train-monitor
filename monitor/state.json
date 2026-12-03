@@ -1,15 +1,6 @@
 {
- "active": {
-  "jrwest:hokurikubiwako": {
-   "cause": "動物と接触",
-   "company": "JR西日本",
-   "hint": "山科駅・京都駅",
-   "line": "北陸線・琵琶湖線",
-   "status": "遅延",
-   "transfer": false
-  }
- },
- "checked_at": "2026-12-02T22:59:57.983415+09:00",
+ "active": {},
+ "checked_at": "2026-12-04T01:26:21.572569+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,

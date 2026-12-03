@@ -607,3 +607,4 @@
 {"ts": "2026-12-01T09:22:59.919488+09:00", "type": "recover", "key": "jrwest:kyoto", "company": "JR西日本", "line": "JR京都線", "status": "遅延", "transfer": true, "detail": "お客様と接触"}
 {"ts": "2026-12-02T01:23:44.396476+09:00", "type": "recover", "key": "jrwest:sanin1", "company": "JR西日本", "line": "山陰線(園部-福知山)", "status": "一部列車遅延", "transfer": false, "detail": "動物と接触"}
 {"ts": "2026-12-02T22:59:57.983415+09:00", "type": "new", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
+{"ts": "2026-12-04T01:26:21.572569+09:00", "type": "recover", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
