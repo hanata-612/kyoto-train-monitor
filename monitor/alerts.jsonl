@@ -612,3 +612,5 @@
 {"ts": "2026-12-07T20:40:42.096397+09:00", "type": "recover", "key": "jrwest:kyoto", "company": "JR西日本", "line": "JR京都線", "status": "遅延", "transfer": false, "detail": "踏切内車立ち往生"}
 {"ts": "2026-12-08T09:48:25.619990+09:00", "type": "new", "key": "jrwest:yamatoji", "company": "JR西日本", "line": "大和路線", "status": "遅延", "transfer": true, "detail": "踏切内人立ち往生"}
 {"ts": "2026-12-08T20:21:09.516844+09:00", "type": "recover", "key": "jrwest:yamatoji", "company": "JR西日本", "line": "大和路線", "status": "遅延", "transfer": true, "detail": "踏切内人立ち往生"}
+{"ts": "2026-12-09T07:31:03.793984+09:00", "type": "new", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
+{"ts": "2026-12-09T07:31:03.793984+09:00", "type": "new", "key": "jrwest:kyoto", "company": "JR西日本", "line": "JR京都線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
