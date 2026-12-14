@@ -616,3 +616,4 @@
 {"ts": "2026-12-09T07:31:03.793984+09:00", "type": "new", "key": "jrwest:kyoto", "company": "JR西日本", "line": "JR京都線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
 {"ts": "2026-12-09T16:04:59.960845+09:00", "type": "recover", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
 {"ts": "2026-12-09T16:04:59.960845+09:00", "type": "recover", "key": "jrwest:kyoto", "company": "JR西日本", "line": "JR京都線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
+{"ts": "2026-12-14T15:21:20.754887+09:00", "type": "new", "key": "jrwest:kosei", "company": "JR西日本", "line": "湖西線", "status": "一部列車運休", "transfer": false, "detail": "強風"}

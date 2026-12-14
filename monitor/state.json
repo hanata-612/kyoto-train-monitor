@@ -1,6 +1,15 @@
 {
- "active": {},
- "checked_at": "2026-12-14T01:05:41.813579+09:00",
+ "active": {
+  "jrwest:kosei": {
+   "cause": "強風",
+   "company": "JR西日本",
+   "hint": "山科駅・京都駅",
+   "line": "湖西線",
+   "status": "一部列車運休",
+   "transfer": false
+  }
+ },
+ "checked_at": "2026-12-14T15:21:20.754887+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,
