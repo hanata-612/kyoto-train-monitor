@@ -1,6 +1,6 @@
 {
  "active": {},
- "checked_at": "2026-12-20T05:29:22.142524+09:00",
+ "checked_at": "2026-12-20T08:20:44.290020+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,
@@ -11,7 +11,7 @@
  "failures": {
   "hankyu": 0,
   "jrwest": 0,
-  "keihan": 1,
+  "keihan": 0,
   "kintetsu": 0,
   "kyotosubway": 0
  }
