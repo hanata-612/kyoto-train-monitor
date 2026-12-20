@@ -1,6 +1,23 @@
 {
- "active": {},
- "checked_at": "2026-12-20T16:57:11.889043+09:00",
+ "active": {
+  "jrwest:nara": {
+   "cause": "動物と接触",
+   "company": "JR西日本",
+   "hint": "東福寺・稲荷・桃山",
+   "line": "奈良線",
+   "status": "遅延",
+   "transfer": false
+  },
+  "jrwest:sanin1": {
+   "cause": "接続待ち合わせ",
+   "company": "JR西日本",
+   "hint": "なし(市外中心・京都市内への影響は限定的)",
+   "line": "山陰線(園部-福知山)",
+   "status": "一部列車遅延",
+   "transfer": false
+  }
+ },
+ "checked_at": "2026-12-20T23:06:31.336826+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,
