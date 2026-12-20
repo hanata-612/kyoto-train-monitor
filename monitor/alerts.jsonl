@@ -626,3 +626,5 @@
 {"ts": "2026-12-20T16:57:11.889043+09:00", "type": "recover", "key": "jrwest:sagano", "company": "JR西日本", "line": "嵯峨野線", "status": "遅延", "transfer": false, "detail": "車両の確認"}
 {"ts": "2026-12-20T23:06:31.336826+09:00", "type": "new", "key": "jrwest:nara", "company": "JR西日本", "line": "奈良線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
 {"ts": "2026-12-20T23:06:31.336826+09:00", "type": "new", "key": "jrwest:sanin1", "company": "JR西日本", "line": "山陰線(園部-福知山)", "status": "一部列車遅延", "transfer": false, "detail": "接続待ち合わせ"}
+{"ts": "2026-12-21T03:16:10.189179+09:00", "type": "recover", "key": "jrwest:nara", "company": "JR西日本", "line": "奈良線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
+{"ts": "2026-12-21T03:16:10.189179+09:00", "type": "recover", "key": "jrwest:sanin1", "company": "JR西日本", "line": "山陰線(園部-福知山)", "status": "一部列車遅延", "transfer": false, "detail": "接続待ち合わせ"}
