@@ -1,15 +1,6 @@
 {
- "active": {
-  "jrwest:sagano": {
-   "cause": "車両の確認",
-   "company": "JR西日本",
-   "hint": "嵯峨嵐山・二条・円町・太秦",
-   "line": "嵯峨野線",
-   "status": "遅延",
-   "transfer": false
-  }
- },
- "checked_at": "2026-12-20T11:05:19.438251+09:00",
+ "active": {},
+ "checked_at": "2026-12-20T16:57:11.889043+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,
