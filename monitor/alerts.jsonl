@@ -634,3 +634,6 @@
 {"ts": "2026-12-22T07:49:57.762234+09:00", "type": "new", "key": "jrwest:yamatoji", "company": "JR西日本", "line": "大和路線", "status": "遅延", "transfer": true, "detail": "架線の確認"}
 {"ts": "2026-12-22T12:34:48.686122+09:00", "type": "recover", "key": "jrwest:nara", "company": "JR西日本", "line": "奈良線", "status": "遅延", "transfer": true, "detail": "架線の確認"}
 {"ts": "2026-12-22T12:34:48.686122+09:00", "type": "recover", "key": "jrwest:yamatoji", "company": "JR西日本", "line": "大和路線", "status": "遅延", "transfer": true, "detail": "架線の確認"}
+{"ts": "2026-12-24T06:37:22.150504+09:00", "type": "new", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
+{"ts": "2026-12-24T06:37:22.150504+09:00", "type": "new", "key": "jrwest:kyoto", "company": "JR西日本", "line": "JR京都線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
+{"ts": "2026-12-24T06:37:22.150504+09:00", "type": "new", "key": "jrwest:sagano", "company": "JR西日本", "line": "嵯峨野線", "status": "遅延", "transfer": false, "detail": "動物と接触"}

@@ -1,6 +1,31 @@
 {
- "active": {},
- "checked_at": "2026-12-24T01:40:52.677407+09:00",
+ "active": {
+  "jrwest:hokurikubiwako": {
+   "cause": "動物と接触",
+   "company": "JR西日本",
+   "hint": "山科駅・京都駅",
+   "line": "北陸線・琵琶湖線",
+   "status": "遅延",
+   "transfer": false
+  },
+  "jrwest:kyoto": {
+   "cause": "動物と接触",
+   "company": "JR西日本",
+   "hint": "京都駅",
+   "line": "JR京都線",
+   "status": "遅延",
+   "transfer": false
+  },
+  "jrwest:sagano": {
+   "cause": "動物と接触",
+   "company": "JR西日本",
+   "hint": "嵯峨嵐山・二条・円町・太秦",
+   "line": "嵯峨野線",
+   "status": "遅延",
+   "transfer": false
+  }
+ },
+ "checked_at": "2026-12-24T06:37:22.150504+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,
