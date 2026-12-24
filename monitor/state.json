@@ -8,6 +8,14 @@
    "status": "遅延",
    "transfer": false
   },
+  "jrwest:kosei": {
+   "cause": "動物と接触",
+   "company": "JR西日本",
+   "hint": "山科駅・京都駅",
+   "line": "湖西線",
+   "status": "遅延",
+   "transfer": false
+  },
   "jrwest:kyoto": {
    "cause": "動物と接触",
    "company": "JR西日本",
@@ -15,17 +23,9 @@
    "line": "JR京都線",
    "status": "遅延",
    "transfer": false
-  },
-  "jrwest:sagano": {
-   "cause": "動物と接触",
-   "company": "JR西日本",
-   "hint": "嵯峨嵐山・二条・円町・太秦",
-   "line": "嵯峨野線",
-   "status": "遅延",
-   "transfer": false
   }
  },
- "checked_at": "2026-12-24T06:37:22.150504+09:00",
+ "checked_at": "2026-12-24T10:52:15.318976+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,
