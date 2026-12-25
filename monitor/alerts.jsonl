@@ -648,3 +648,5 @@
 {"ts": "2026-12-25T05:53:30.319848+09:00", "type": "recover", "key": "jrwest:kyoto", "company": "JR西日本", "line": "JR京都線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
 {"ts": "2026-12-26T00:09:19.897041+09:00", "type": "new", "key": "jrwest:kusatsu", "company": "JR西日本", "line": "草津線", "status": "遅延", "transfer": false, "detail": "倒木"}
 {"ts": "2026-12-26T00:09:19.897041+09:00", "type": "new", "key": "jrwest:yamatoji", "company": "JR西日本", "line": "大和路線", "status": "遅延", "transfer": false, "detail": "人と接触"}
+{"ts": "2026-12-26T05:31:08.811109+09:00", "type": "recover", "key": "jrwest:kusatsu", "company": "JR西日本", "line": "草津線", "status": "遅延", "transfer": false, "detail": "倒木"}
+{"ts": "2026-12-26T05:31:08.811109+09:00", "type": "recover", "key": "jrwest:yamatoji", "company": "JR西日本", "line": "大和路線", "status": "遅延", "transfer": false, "detail": "人と接触"}
