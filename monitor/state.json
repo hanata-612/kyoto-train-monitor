@@ -1,15 +1,6 @@
 {
- "active": {
-  "jrwest:sanin1": {
-   "cause": "大雪",
-   "company": "JR西日本",
-   "hint": "なし(市外中心・京都市内への影響は限定的)",
-   "line": "山陰線(園部-福知山)",
-   "status": "一部列車運休",
-   "transfer": false
-  }
- },
- "checked_at": "2026-12-27T03:23:28.185784+09:00",
+ "active": {},
+ "checked_at": "2026-12-27T07:13:59.389108+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,
