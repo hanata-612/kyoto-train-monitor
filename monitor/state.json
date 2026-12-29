@@ -1,6 +1,15 @@
 {
- "active": {},
- "checked_at": "2026-12-29T05:55:07.050248+09:00",
+ "active": {
+  "jrwest:hokurikubiwako": {
+   "cause": "踏切の確認",
+   "company": "JR西日本",
+   "hint": "山科駅・京都駅",
+   "line": "北陸線・琵琶湖線",
+   "status": "遅延",
+   "transfer": false
+  }
+ },
+ "checked_at": "2026-12-29T12:25:06.058942+09:00",
  "failure_alerted": {
   "hankyu": false,
   "jrwest": false,

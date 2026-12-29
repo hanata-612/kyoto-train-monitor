@@ -652,3 +652,4 @@
 {"ts": "2026-12-26T05:31:08.811109+09:00", "type": "recover", "key": "jrwest:yamatoji", "company": "JR西日本", "line": "大和路線", "status": "遅延", "transfer": false, "detail": "人と接触"}
 {"ts": "2026-12-26T15:34:49.424593+09:00", "type": "new", "key": "jrwest:sanin1", "company": "JR西日本", "line": "山陰線(園部-福知山)", "status": "一部列車運休", "transfer": false, "detail": "倒竹"}
 {"ts": "2026-12-27T07:13:59.389108+09:00", "type": "recover", "key": "jrwest:sanin1", "company": "JR西日本", "line": "山陰線(園部-福知山)", "status": "一部列車運休", "transfer": false, "detail": "大雪"}
+{"ts": "2026-12-29T12:25:06.058942+09:00", "type": "new", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "遅延", "transfer": false, "detail": "踏切の確認"}
