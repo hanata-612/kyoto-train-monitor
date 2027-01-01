@@ -656,3 +656,5 @@
 {"ts": "2026-12-29T20:27:21.813617+09:00", "type": "recover", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "遅延", "transfer": false, "detail": "踏切の確認"}
 {"ts": "2026-12-30T23:54:25.029893+09:00", "type": "new", "key": "jrwest:kusatsu", "company": "JR西日本", "line": "草津線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
 {"ts": "2026-12-31T06:00:16.285983+09:00", "type": "recover", "key": "jrwest:kusatsu", "company": "JR西日本", "line": "草津線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
+{"ts": "2027-01-01T11:50:58.322228+09:00", "type": "new", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "遅延", "transfer": false, "detail": "強風"}
+{"ts": "2027-01-01T11:50:58.322228+09:00", "type": "new", "key": "jrwest:kosei", "company": "JR西日本", "line": "湖西線", "status": "遅延", "transfer": false, "detail": "強風"}
