@@ -658,3 +658,7 @@
 {"ts": "2026-12-31T06:00:16.285983+09:00", "type": "recover", "key": "jrwest:kusatsu", "company": "JR西日本", "line": "草津線", "status": "遅延", "transfer": false, "detail": "動物と接触"}
 {"ts": "2027-01-01T11:50:58.322228+09:00", "type": "new", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "遅延", "transfer": false, "detail": "強風"}
 {"ts": "2027-01-01T11:50:58.322228+09:00", "type": "new", "key": "jrwest:kosei", "company": "JR西日本", "line": "湖西線", "status": "遅延", "transfer": false, "detail": "強風"}
+{"ts": "2027-01-01T19:35:23.290850+09:00", "type": "change", "key": "jrwest:hokurikubiwako", "company": "JR西日本", "line": "北陸線・琵琶湖線", "status": "一部列車運休", "transfer": false, "detail": "大雪"}
+{"ts": "2027-01-01T19:35:23.290850+09:00", "type": "change", "key": "jrwest:kosei", "company": "JR西日本", "line": "湖西線", "status": "一部列車運休", "transfer": false, "detail": "大雪"}
+{"ts": "2027-01-01T19:35:23.290850+09:00", "type": "new", "key": "jrwest:sanin1", "company": "JR西日本", "line": "山陰線(園部-福知山)", "status": "一部列車遅延", "transfer": false, "detail": "倒竹"}
+{"ts": "2027-01-01T19:35:23.290850+09:00", "type": "new", "key": "jrwest:yamatoji", "company": "JR西日本", "line": "大和路線", "status": "遅延", "transfer": false, "detail": "架線に支障物"}
